@@ -4,5 +4,5 @@ Manage a team of ceo, cpu architect, accountant and software developer in a proc
 
 While each turn goes, make deals with factories or other types of companies to expand your own cpu microarchitecture to all world as fast as possible to challenge other corporations through science, luck, money and even trickery!
 
-Develop new APIs to your advantage and push into market to gain superior position in benchmarks, games and professional software that all are created with this game's script engine by players and NPCs. 
+Develop new APIs to your advantage and push into market to gain superior position in benchmarks, games and professional software that all are created with this game's script engine by players and NPCs. Games attract fanboys, professional softwares attract money but benchmarks determine everything. 
 
