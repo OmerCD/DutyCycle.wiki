@@ -12,7 +12,9 @@ CPU wars will be conducted on many dimensions and every skill will have impact o
 
 * Physical optimization. 1 to 100 value range. Affects power efficiency, die-area efficiency, shrinking transistor size, lowering voltages.
 
-Example: transistor size = ((100 micrometer) - ( logical_op / 100 )*(80 micrometer) )/(pow(2,(1+(12*physical_op /100)))/2) 
+Example: 
+
+`transistor size = ((100 micrometer) - ( logical_op / 100 )*(80 micrometer) )/(pow(2,(1+(12*physical_op /100)))/2) `
 
 transistor size starts with 99 micrometers and ends at around 1 nanometer. 
 
