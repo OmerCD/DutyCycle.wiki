@@ -5,4 +5,6 @@
 * Challange other companies products ranging from scalar in order architectures to superscalar out of order many core architectures.
 * Keep number of transistors, TDP value and die space under restrictions which is determined by your economical limits and factory capability constraints. 
 
+Simplicity in design makes it funny for even a "fanboy" while advanced options give more value to real designers' capabilities.
+
 **(tamamlanacak)**
