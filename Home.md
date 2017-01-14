@@ -6,3 +6,6 @@ While each turn goes, make deals with factories or other types of companies to e
 
 Develop new APIs to your advantage and push into market to gain superior position in benchmarks, games and professional software that all are created with this game's script engine by players and NPCs. Games attract fanboys, professional softwares attract money but benchmarks determine everything. 
 
+Design your own microarchitecture loosely based on The von Neumann architecture. Add in more ALUs whenever die area is profitable, develop tighter timings for FPUs through research and development, optimize data path using dedicated bus logic and similar helpers, create new types of modules from multiple existing modules to achieve many-core ultra-threaded central processor technology and even a graphics processor!
+
+Ultimately become a most successful brand in history until the last upcoming world war stresses your secret tower-defense capabilities on your headquarters and strength of intelligence department.
