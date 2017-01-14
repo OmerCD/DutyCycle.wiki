@@ -1,5 +1,3 @@
-# NPC Stats
-
 NPCs are instances of players with exception of enabled auto-control over player stats depending on random patterns of "needs". This needs are different for each NPC and changes slightly over many game turns.
 
 * Software preference. 1 - 100 range. 1 to 40 is pc games range, 41 to 70 adds office programs and benchmarks to list, 71-89 adds basic software development to list (such as visual studio, assembler, java), 90-99 adds industrial softwares that need more compute power, 100 adds neural network and similar GPGPU friendly softwares to an NPCs preferably used software types.
